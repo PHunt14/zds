@@ -1,0 +1,53 @@
+.clients {
+  /* page wrapper */
+}
+
+/* Header */
+.header {
+  text-align: center;
+  padding: var(--spacing-2xl) 0 var(--spacing-lg);
+}
+
+.subtitle {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-lg);
+}
+
+/* Client Grid */
+.clientGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-lg);
+}
+
+.clientCard {
+  display: block;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius);
+  padding: var(--spacing-lg);
+  text-decoration: none;
+  color: var(--color-text);
+  transition: border-color var(--transition-normal), transform var(--transition-normal);
+}
+
+.clientCard:hover {
+  border-color: var(--color-highlight);
+  transform: translateY(-2px);
+}
+
+.clientName {
+  font-size: var(--font-size-xl);
+  margin-bottom: var(--spacing-sm);
+}
+
+.clientDescription {
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-md);
+}
+
+.clientLink {
+  color: var(--color-highlight);
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+}
